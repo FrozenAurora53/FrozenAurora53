@@ -1,16 +1,14 @@
-## Hi there 👋
+# Howdy, I'm FrozenAurora53
 
-<!--
-**FrozenAurora53/FrozenAurora53** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer · Always learning something new
 
-Here are some ideas to get you started:
+> Morning! Tinkering with Linux. Mostly TypeScript & React. Never far from football. Native Croatian, fluent Latvian. 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a iOS developer. Weekend hacker. Based in Shenzhen China.
+
+**What do you work with?**
+SQL, Swift, Rust & Linux, Python & pandas, Go & Docker, Julia, Kotlin & Android.
+
+**Any fun fact?**
+I think naming things is the hard part.
